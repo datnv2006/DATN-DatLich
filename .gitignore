@@ -1,6 +1,4 @@
-# ======================
 # Node / Frontend
-# ======================
 node_modules/
 dist/
 dist-ssr/
@@ -14,36 +12,24 @@ pnpm-debug.log*
 # Vite
 *.timestamp-*-*.mjs
 
-# ======================
 # Java / Spring Boot
-# ======================
 target/
 .mvn/wrapper/maven-wrapper.jar
 
-# ======================
 # IDE
-# ======================
 .vscode/*
 !.vscode/extensions.json
 .idea/
 *.iml
-*.ipr
-*.iws
 
-# ======================
 # OS
-# ======================
 .DS_Store
 
-# ======================
-# Build / Cache
-# ======================
+# Cache
 *.tsbuildinfo
 .eslintcache
 
-# ======================
 # Test
-# ======================
 /cypress/videos/
 /cypress/screenshots/
 __screenshots__/
